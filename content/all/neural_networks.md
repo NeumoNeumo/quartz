@@ -96,6 +96,8 @@ $$ \left| \|\rho(Mx)-\rho(My)\|^2 - \left[ \frac12\|x-y\|^2 - \|x\|\|y\|\psi(x,y
 
 在有层级关系的数据中，线性模型会倾向于先学习宏观差异(例如动物与植物的区别)再精细化（例如猫和狗的区别）。[^37]
 
+模型参数越多，就越容易拟合噪声，导致泛化性能恶化；但当参数多到一定程度时，模型具有更多的自由度，可以以更小的参数扰动实现相同的训练误差，故double descent。设真实的数据为$y=x^\top w+\varepsilon, \qquad x\sim\mathcal N(0,I_d),\quad \varepsilon\sim\mathcal N(0,\sigma^2)$，我们用一个$d$维向量去回归，并且$d$个数字中取定$p$个位置可以非0，其余均为0，于是随着$p$的变动我们可以模拟不同规模的网络的拟合。在这个理论模型中我们可以复现double descent。[^39]
+
 ## Ref
 
 [^1]: [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)
@@ -136,3 +138,4 @@ $$ \left| \|\rho(Mx)-\rho(My)\|^2 - \left[ \frac12\|x-y\|^2 - \|x\|\|y\|\psi(x,y
 [^36]: [Provable Scaling Laws of Feature Emergence from Learning Dynamics of Grokking](https://arxiv.org/abs/2509.21519)
 [^37]: [A mathematical theory of semantic development in deep neural networks](https://arxiv.org/abs/1810.10531)
 [^38]: [Feature emergence via margin maximization: case studies in algebraic tasks](https://arxiv.org/abs/2311.07568)
+[^39]: [Understanding the Double Descent Phenomenon in Deep Learning](https://arxiv.org/abs/2403.10459)

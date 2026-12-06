@@ -25,6 +25,7 @@ So we can define the Helmholts free energy as $U-TS$
 
 Also
 
+$$
 \begin{aligned}
 \Delta S_{\mathrm{tot}}
 &=\Delta S_A+\Delta S_B\\
@@ -32,6 +33,7 @@ Also
 &=\Delta S_A-\frac{\Delta U_A+p\Delta V_A}{T}\\
 &=-\frac{1}{T}\Delta(U_A+pV_A-TS_A)
 \end{aligned}
+$$
 
 yields Gibbs free energy.
 
