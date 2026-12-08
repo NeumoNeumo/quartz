@@ -1,6 +1,6 @@
 ---
 id: Noether_thm
-title: Noether_thm
+title: "Noether's theorem"
 aliases: []
 tags: []
 ---
