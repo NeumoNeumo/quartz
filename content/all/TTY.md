@@ -14,9 +14,11 @@ Then a device that can both type and print characters is invented to remotely co
 
 A user interacts with the master side (`ptmx`) of a "pseudo tty"(`pty`). And a program interacts with the slave side (`pts`) of an `pty`. In modern linux, `pty` is implemented by `pts`(slave) and `ptmx`(master). Every time `ptmx` is opened, a associated `pts` file is created. If you want to execute a command, the command is written into the `ptmx` file then to `pts` and then transferred to the shell program behind it. Interestingly, they superficially opens the same `ptmx` but those `ptmx`s are different underneath. For more information about how the terminal multiplexer works, check [this repo](https://github.com/deadpixi/mtm)  and [this linux man](https://linux.die.net/man/4/ptmx) please. 
 
-![](../00-Attachments/tty_case3.png)
+![](../00-Attachments/tty_3.svg)
 
-![](../00-Attachments/tty_case4.png)
+![](../00-Attachments/tty_4.svg)
+
+![](../00-Attachments/tmux_pty.svg)
 
 The line discipline is to provide terminal semantics independently of the underlying hardware or transport mechanism. For example
 - If you type `hello<Backspace>!` you would expect the shell to receive `hell!`. The canonical mode of the line descipline can do that for you. You can also disable it with `stty -icanon` so that the application would receive every key you type. 
