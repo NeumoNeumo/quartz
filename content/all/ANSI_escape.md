@@ -10,6 +10,8 @@ tags:
 
 ANSI escape sequences are a standard for in-band signaling.
 
+#FUN
+Improve the following answer [[tmp1]]
 > [!info] Can I type "`ESC`[31mHello, World!`ESC`[0m\n" in the terminal to get red letters?
 > No. 
 
